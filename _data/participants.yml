@@ -209,3 +209,15 @@
 - name: Matteo
   surname: Spadetto
   affiliation: University of Nottingham
+
+- name: Jurij
+  surname: Lanfranco
+  affiliation: Unaffiliated
+
+- name: Francesco
+  surname: Gallinaro
+  affiliation: Scuola Normale Superiore
+
+- name: Matthew
+  surname: Di Meglio
+  affiliation: Laboratoire Méthodes Formelles, Inria, CNRS, ENS Paris-Saclay, Université Paris-Saclay
