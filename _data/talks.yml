@@ -1,40 +1,46 @@
 # ItaCa 2026 talks. Add slot: "1"–"19" for contributed talks when scheduled.
-# Add abs: "filename.pdf" only after uploading the PDF to assets/abstracts/.
 accepted:
 - author:
     name: Marco
     surname: Abbadini
     affiliation: Université Catholique de Louvain
   title: A topos for étale-finite Heyting algebras
+  abs: final-abstracts/abbadini.pdf
 - author:
     name: Igor
     surname: Baković
   title: Enhanced modules and the sizes of a Yoneda structure
+  abs: final-abstracts/bakovic.pdf
 - author:
     name: Matteo
     surname: Capucci
     affiliation: University of Strathclyde, Independent researcher
   title: The universal property of the behavioural theory of systems
+  abs: final-abstracts/capucci.pdf
 - author:
     name: Luigi
     surname: Caputi
     affiliation: Università degli Studi di Modena e Reggio Emilia
   title: On the K-theory of matroids with Tutte coverings
+  abs: final-abstracts/caputi.pdf
 - author:
     name: Elena
     surname: Caviglia
     affiliation: Stellenbosch University
   title: 2-categorical algebra in 2-categories of lattices
+  abs: final-abstracts/caviglia.pdf
 - author:
     name: Eleftherios
     surname: Chatzitheodoridis
     affiliation: Virginia Commonwealth University
   title: Trees associated with unitary partition complexes
+  abs: final-abstracts/chatzitheodoridis.pdf
 - author:
     name: Cipriano Junior
     surname: Cioffo
     affiliation: Università degli Studi di Pisa
   title: A doctrine for Bayesian update
+  abs: final-abstracts/cioffo.pdf
 - author:
     name: Matthew 
     surname: Di Meglio
@@ -45,66 +51,79 @@ accepted:
     surname: Geenis
     affiliation: Université Catholique de Louvain
   title: '“2-nil or not 2-nil, that is the question”: a new perspective on two-step nilpotent varieties'
+  abs: final-abstracts/geenis.pdf
 - author:
     name: Andrea
     surname: Giusto
     affiliation: Università degli Studi di Genova
   title: 'Comprehending differentiation: a fibrational approach to higher order differentiation'
+  abs: final-abstracts/giusto.pdf
 - author:
     name: Manuel
     surname: Mancini
     affiliation: Université Catholique de Louvain
   title: Algebraic coherence and action accessibility in varieties of skew braces
+  abs: final-abstracts/mancini.pdf
 - author:
     name: Samuele
     surname: Maschio
     affiliation: Università degli Studi di Padova
   title: Towards a categorical account of relativization
+  abs: final-abstracts/maschio.pdf
 - author:
     name: Luca
     surname: Mesiti
     affiliation: Vrije Universiteit Brussel
   title: 2-categorical universal algebra
+  abs: final-abstracts/mesiti.pdf
 - author:
     name: Ming
     surname: Ng
     affiliation: Université d'Artois
   title: Double-categorical frameworks for K-theory
+  abs: final-abstracts/ng.pdf
 - author:
     name: Michele
     surname: Riva
     affiliation: The University of Manchester
   title: Normalisation of S-monads
+  abs: final-abstracts/riva.pdf
 - author:
     name: Gabriel
     surname: Saadia
     affiliation: Stockholm University
   title: 'Categorified convergence: dropping the ‘ultra’ from ‘virtual ultracategories’'
+  abs: final-abstracts/saadia.pdf
 - author:
     name: Pietro
     surname: Sabelli
     affiliation: Università degli Studi di Padova
   title: On the equivalence between categorical structures and dependent type theories
+  abs: final-abstracts/sabelli.pdf
 - author:
     name: Chiara
     surname: Sava
     affiliation: Università degli Studi di Milano
   title: Derivations as algebras
+  abs: final-abstracts/sava.pdf
 - author:
     name: Umberto
     surname: Tarantino
     affiliation: IRIF, Université Paris Cité
   title: Conceptual completions of doctrines
+  abs: final-abstracts/tarantino.pdf
 - author:
     name: Thomas Krishna
     surname: Waring
     affiliation: Università Roma Tre
   title: Lattice models of linear logic
+  abs: final-abstracts/waring.pdf
 - author:
     name: Joshua
     surname: Wrigley
     affiliation: Masarykova Univerzita
   title: The subtopos of existentially closed models
+  abs: final-abstracts/wrigley.pdf
 invited:
 - slot: guest
   author:
@@ -112,3 +131,4 @@ invited:
     surname: Peruzzi
     affiliation: Università degli Studi di Firenze
   title: The development of category theory in Italy (1973–2003)
+  abs: final-abstracts/peruzzi.pdf
