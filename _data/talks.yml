@@ -46,6 +46,7 @@ accepted:
     surname: Di Meglio
     affiliation: Laboratoire Méthodes Formelles, Inria, CNRS, ENS Paris-Saclay, Université Paris-Saclay
   title: 'Independence is all you need: composing co-relations without pushouts'
+  abs: final-abstracts/dimeglio.pdf
 - author:   
     name: Logan
     surname: Geenis
