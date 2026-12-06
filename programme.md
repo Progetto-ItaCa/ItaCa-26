@@ -31,23 +31,19 @@ layout: page
           {% if t %}
 
             <span class="programme-speaker">
-              {{ t.author.name }} {{ t.author.surname }}
+              {% if t.abs %}
+                <a href="{{ '/assets/abstracts/' | append: t.abs | relative_url }}"
+                  target="_blank" rel="noopener">
+                  {{ t.author.name }} {{ t.author.surname }}
+                </a>
+              {% else %}
+                {{ t.author.name }} {{ t.author.surname }}
+              {% endif %}
+
               {% if slot.type == "guest" %}
                 <span class="programme-guest-label">Guest talk</span>
               {% endif %}
             </span>
-
-            {% if t.title %}
-              {% if t.abs %}
-                <a class="programme-title"
-                   href="{{ '/assets/abstracts/' | append: t.abs | relative_url }}"
-                   target="_blank" rel="noopener">
-                  {{ t.title }}
-                </a>
-              {% else %}
-                <span class="programme-title">{{ t.title }}</span>
-              {% endif %}
-            {% endif %}
 
           {% else %}
 
