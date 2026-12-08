@@ -9,6 +9,7 @@ accepted:
 - author:
     name: Igor
     surname: Baković
+    affiliation: Unaffiliated
   title: Enhanced modules and the sizes of a Yoneda structure
   abs: final-abstracts/bakovic.pdf
   slot: "21"
