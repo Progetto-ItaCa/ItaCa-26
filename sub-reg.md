@@ -34,10 +34,10 @@ The price is **€55 per person**.
 
 #### Menu
 
-- *Bruschetta di cavolo nero e fagioli* - Toasted bread with Tuscan kale and beans
-- *Penne al ragù di cinghiale* - Penne with wild boar ragù
-- *Bocconcini di vitella con patate in umido* - Stewed veal with potatoes
-- *Torta della nonna* - Traditional Italian custard tart with pine nuts
+- *Bruschetta di cavolo nero e fagioli* -- Toasted bread with Tuscan kale and beans
+- *Penne al ragù di cinghiale* -- Penne with wild boar ragù
+- *Bocconcini di vitella con patate in umido* -- Stewed veal with potatoes
+- *Torta della nonna* -- Traditional Italian custard tart with pine nuts
 
 Water, house Chianti wine and coffee are included.
 
