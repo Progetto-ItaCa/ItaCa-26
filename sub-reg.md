@@ -5,7 +5,7 @@ permalink: /register-submit/
 layout: page
 ---
 
-Participation is free of charge, but registration is mandatory. 
+<!-- Participation is free of charge, but registration is mandatory. -->
 
 Registration is now closed.
 
